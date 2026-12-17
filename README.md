@@ -1,8 +1,8 @@
 ## ~$ whoami
 
-Just building apps, streamlining workflows, and obsessively optimizing every and anything.
+building apps, streamlining workflows, and obsessively optimizing every and anything.
 
-If a task is repetitive, clunky, or feels slightly slow, I'll probably end up writing an automation or rewriting it from scratch.
+If any task is repetitive, clunky, or feels slightly slow, I'll probably spend all night writing up an automation or rewriting it from scratch.
 
 ### Currently
 
